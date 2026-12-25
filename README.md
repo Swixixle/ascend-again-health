@@ -1,12 +1,12 @@
-# Ascend Again Health
+# Maksimovich Medical Center
 
 **The lab released Mabel’s blood count. Has anyone reviewed it?**
 
-Ascend Again Health is a fictional hospital where learners practice the handoffs between people, departments and shifts. Follow a felt possum from a bedside call into the chart, then switch roles to see what the next person actually knows.
+Maksimovich Medical Center is a fictional hospital where learners practice the handoffs between people, departments and shifts. Follow a felt possum from a bedside call into the chart, then switch roles to see what the next person actually knows.
 
 [![Three felt patients in the Live Bedside library with their simulated vital signs](images/cast.jpg)](https://abg-machine-production.up.railway.app/suite/)
 
-**[Open Ascend Again Health](https://abg-machine-production.up.railway.app/suite/)** · **[Take a bedside call](https://abg-machine-production.up.railway.app/bedside/#cases)** · **[Open Mabel’s chart](https://abg-machine-production.up.railway.app/patient-chart/master.html)** · **[Run a guided handoff](https://abg-machine-production.up.railway.app/patient-chart/master.html?pilot=1)**
+**[Open Maksimovich Medical Center](https://abg-machine-production.up.railway.app/suite/)** · **[Take a bedside call](https://abg-machine-production.up.railway.app/bedside/#cases)** · **[Open Mabel’s chart](https://abg-machine-production.up.railway.app/patient-chart/master.html)** · **[Run a guided handoff](https://abg-machine-production.up.railway.app/patient-chart/master.html?pilot=1)**
 
 > Educational prototype. Independent clinical validation is pending. Use fictional data only. Never use this for patient care or enter real patient information.
 
