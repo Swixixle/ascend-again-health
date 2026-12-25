@@ -4,9 +4,9 @@
 
 Ascend Again Health is a fictional hospital where learners practice the handoffs between people, departments and shifts. Follow a felt possum from a bedside call into the chart, then switch roles to see what the next person actually knows.
 
-[![Three felt patients in the Live Bedside library with their simulated vital signs](images/cast.jpg)](https://abg-machine-production.up.railway.app/bedside/)
+[![Three felt patients in the Live Bedside library with their simulated vital signs](images/cast.jpg)](https://abg-machine-production.up.railway.app/suite/)
 
-**[Take a bedside call](https://abg-machine-production.up.railway.app/bedside/)** · **[Open Mabel’s chart](https://abg-machine-production.up.railway.app/patient-chart/master.html)** · **[Run a guided handoff](https://abg-machine-production.up.railway.app/patient-chart/master.html?pilot=1)**
+**[Open Ascend Again Health](https://abg-machine-production.up.railway.app/suite/)** · **[Take a bedside call](https://abg-machine-production.up.railway.app/bedside/#cases)** · **[Open Mabel’s chart](https://abg-machine-production.up.railway.app/patient-chart/master.html)** · **[Run a guided handoff](https://abg-machine-production.up.railway.app/patient-chart/master.html?pilot=1)**
 
 > Educational prototype. Independent clinical validation is pending. Use fictional data only. Never use this for patient care or enter real patient information.
 
@@ -28,10 +28,10 @@ The headset-wearing Help Desk can switch views and prepare drafts. It runs in th
 | --- | --- |
 | [Hospital Command Center](https://abg-machine-production.up.railway.app/patient-chart/master.html?hospital=1) | Explore six departments and 106 beds. Place a patient, transfer them and inspect the census. |
 | [Patient generator](https://abg-machine-production.up.railway.app/patient-chart/master.html?generate=1) | Separate history from today’s problem. Review the parsed visit before creating a chart or a bedside admission. |
-| [Live Bedside](https://abg-machine-production.up.railway.app/bedside/) | Take a call, examine the available evidence and decide what to do before the next update. |
-| [ABG Machine](https://abg-machine-production.up.railway.app/) | Interpret an arterial blood gas and explain the reasoning behind your answer. |
-| [Don’t Touch the Vent](https://nursing-vent-production.up.railway.app/) | Practice nursing decisions around ventilator alarms and reassessment. |
-| [Don’t Wake the Baby](https://dont-wake-the-baby-production.up.railway.app/) | Explore pediatric and neonatal scenarios. |
+| [Live Bedside](https://abg-machine-production.up.railway.app/bedside/#cases) | Take a call, examine the available evidence and decide what to do before the next update. |
+| [ABG Machine](https://abg-machine-production.up.railway.app/?open=study) | Interpret an arterial blood gas and explain the reasoning behind your answer. |
+| [Don’t Touch the Vent](https://nursing-vent-production.up.railway.app/?open=study) | Practice nursing decisions around ventilator alarms and reassessment. |
+| [Don’t Wake the Baby](https://dont-wake-the-baby-production.up.railway.app/?open=study) | Explore pediatric and neonatal scenarios. |
 
 ## How the hospital fits together
 
